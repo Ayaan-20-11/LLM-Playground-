@@ -11,16 +11,30 @@
 <br />
 
 <!-- Status & Tech Badges -->
+[![Live Demo](https://img.shields.io/badge/Live_Demo-llmplayground2011.netlify.app-22c55e?style=for-the-badge&logo=netlify&logoColor=white)](https://llmplayground2011.netlify.app/)
 ![Single File](https://img.shields.io/badge/App-Single_File_index.html-f55036?style=for-the-badge&logo=html5&logoColor=white)
 ![Zero Dependencies](https://img.shields.io/badge/Dependencies-Zero-14171d?style=for-the-badge&logo=javascript&logoColor=f7df1e)
 ![Groq API](https://img.shields.io/badge/Groq_API-LIVE_Streaming-22c55e?style=for-the-badge&logo=lightning&logoColor=white)
-![Static Deploy](https://img.shields.io/badge/Deploy-Vercel_Static-000000?style=for-the-badge&logo=vercel&logoColor=white)
 
 <br />
 
 > **Teaching material for first-year engineering students** — readable, plain HTML, CSS, and JavaScript with every section commented (`WHAT THIS DOES`). No frameworks, no build step, no backend, no hardcoded keys.
 
 </div>
+
+---
+
+## 🌐 Live URL
+
+<div align="center">
+
+### 👉 **[Launch LLM Playground Live](https://llmplayground2011.netlify.app/)**
+
+`https://llmplayground2011.netlify.app/`
+
+</div>
+
+> Open the live link, paste your Groq API key (`gsk_...`) in the left sidebar at runtime, and start streaming immediately.
 
 ---
 
